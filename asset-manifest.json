@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/begin-router/static/css/main.f855e6bc.css",
+    "main.js": "/begin-router/static/js/main.7aa82d24.js",
+    "static/js/884.ff52834e.chunk.js": "/begin-router/static/js/884.ff52834e.chunk.js",
+    "static/js/843.7283b614.chunk.js": "/begin-router/static/js/843.7283b614.chunk.js",
+    "static/js/148.9a7f2e84.chunk.js": "/begin-router/static/js/148.9a7f2e84.chunk.js",
+    "static/js/559.fb296b8d.chunk.js": "/begin-router/static/js/559.fb296b8d.chunk.js",
+    "static/js/551.074f4452.chunk.js": "/begin-router/static/js/551.074f4452.chunk.js",
+    "static/js/169.553eb777.chunk.js": "/begin-router/static/js/169.553eb777.chunk.js",
+    "static/js/130.6f4dacf9.chunk.js": "/begin-router/static/js/130.6f4dacf9.chunk.js",
+    "static/media/AUDI.avif": "/begin-router/static/media/AUDI.23d5a70ff87e5f1cdae0.avif",
+    "static/media/Lexus.avif": "/begin-router/static/media/Lexus.6239035ee5a1f37ea6b3.avif",
+    "static/media/Jaguar.avif": "/begin-router/static/media/Jaguar.b0c092a4e43951537d60.avif",
+    "static/media/BMW.webp": "/begin-router/static/media/BMW.ffbf28bd22bf529e7090.webp",
+    "index.html": "/begin-router/index.html",
+    "main.f855e6bc.css.map": "/begin-router/static/css/main.f855e6bc.css.map",
+    "main.7aa82d24.js.map": "/begin-router/static/js/main.7aa82d24.js.map",
+    "884.ff52834e.chunk.js.map": "/begin-router/static/js/884.ff52834e.chunk.js.map",
+    "843.7283b614.chunk.js.map": "/begin-router/static/js/843.7283b614.chunk.js.map",
+    "148.9a7f2e84.chunk.js.map": "/begin-router/static/js/148.9a7f2e84.chunk.js.map",
+    "559.fb296b8d.chunk.js.map": "/begin-router/static/js/559.fb296b8d.chunk.js.map",
+    "551.074f4452.chunk.js.map": "/begin-router/static/js/551.074f4452.chunk.js.map",
+    "169.553eb777.chunk.js.map": "/begin-router/static/js/169.553eb777.chunk.js.map",
+    "130.6f4dacf9.chunk.js.map": "/begin-router/static/js/130.6f4dacf9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.7aa82d24.js"
+  ]
+}

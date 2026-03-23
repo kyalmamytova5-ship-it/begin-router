@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkbegin_router=globalThis.webpackChunkbegin_router||[]).push([[551],{551(e,l,s){s.r(l),s.d(l,{default:()=>r});s(43);var i=s(847),c=s(579);const r=()=>(0,c.jsxs)("div",{children:["Welcome",(0,c.jsxs)("ul",{children:[(0,c.jsx)("li",{children:(0,c.jsx)(i.N_,{to:"/welcome/page1"})}),(0,c.jsx)("li",{children:(0,c.jsx)(i.N_,{to:"/welcome/page2"})})]})]})}}]);
+//# sourceMappingURL=551.074f4452.chunk.js.map

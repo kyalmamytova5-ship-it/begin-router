@@ -1,0 +1,1 @@
+{"version":3,"file":"static/js/169.553eb777.chunk.js","mappings":"oKAEA,MAMA,EANcA,KAEVC,EAAAA,EAAAA,KAAA,OAAAC,SAAK,S","sources":["components/Page1.jsx"],"sourcesContent":["import React from 'react'\r\n\r\nconst Page1 = () => {\r\n  return (\r\n    <div>Page1</div>\r\n  )\r\n}\r\n\r\nexport default Page1"],"names":["Page1","_jsx","children"],"sourceRoot":""}

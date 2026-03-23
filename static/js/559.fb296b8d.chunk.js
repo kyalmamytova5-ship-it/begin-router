@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkbegin_router=globalThis.webpackChunkbegin_router||[]).push([[559],{137(e,s,a){a.r(s),a.d(s,{default:()=>t});a(43);const i=a.p+"static/media/Lexus.6239035ee5a1f37ea6b3.avif";var r=a(579);const t=()=>(0,r.jsxs)("div",{children:[(0,r.jsx)("h1",{children:"LEXUS"}),(0,r.jsx)("img",{src:i,alt:""})]})}}]);
+//# sourceMappingURL=559.fb296b8d.chunk.js.map
